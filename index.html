@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Ventas - EC3 Gomez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📊 Panel de Ventas e Inventario</h1>
+        <p>Control de transacciones en tiempo real</p>
+    </header>
+
+    <main>
+        <section class="dashboard">
+            <div class="tarjeta">
+                <h3>Total Vendido</h3>
+                <p class="monto" id="total-ventas">$0.00</p>
+            </div>
+            <div class="tarjeta">
+                <h3>Productos Registrados</h3>
+                <p class="cantidad">2 Unidades</p>
+            </div>
+        </section>
+
+        <section class="acciones">
+            <h2>Simulador de Nueva Venta</h2>
+            <button id="btn-vender">Simular Venta (+ $150)</button>
+        </section>
+
+        <section class="inventario">
+            <h2>Inventario Actual</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Producto</th>
+                        <th>Precio Base</th>
+                        <th>Stock</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PROD001</td>
+                        <td>Laptop de Escritorio</td>
+                        <td>$850.00</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>PROD002</td>
+                        <td>Teclado Mecánico</td>
+                        <td>$75.00</td>
+                        <td>40</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Proyecto de Ventas Desarrollado en Git</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
